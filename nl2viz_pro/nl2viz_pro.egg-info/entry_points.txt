@@ -1,0 +1,2 @@
+[console_scripts]
+nl2viz = cli:main
